@@ -22,6 +22,7 @@ A curated list of awesome Feishu/Lark APIs, libraries, and resources.
 
 - [Chatopera 飞书 Custom App](https://github.com/chatopera/chatopera.feishu): 通过 Feishu 开放平台和 Chatopera 机器人平台上线企业聊天机器人服务。
 - [giphy-bot](https://github.com/go-lark/examples/tree/main/giphy-bot): A giphy bot which is built with go-lark/gin/gorm as an real world example.
+- [CoreMan](https://github.com/wxkingstar/CoreMan): Self-hosted platform that turns Claude Code / Codex into AI teammates in Feishu/Lark groups — create a bot by scanning a QR code (no public IP needed), every request runs with the asker's own permissions, and write actions go through confirmation cards.
 
 ## Tools
 
