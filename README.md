@@ -59,6 +59,8 @@ A curated list of awesome Feishu/Lark APIs, libraries, and resources.
 - [giphy-bot](https://github.com/go-lark/examples/tree/main/giphy-bot): A giphy bot which is built with go-lark/gin/gorm as an real world example.
 - [CoreMan](https://github.com/wxkingstar/CoreMan): Self-hosted platform that turns Claude Code / Codex into AI teammates in Feishu/Lark groups — create a bot by scanning a QR code (no public IP needed), every request runs with the asker's own permissions, and write actions go through confirmation cards.
 - [skydive_worker](https://github.com/octer-ai/skydive_worker): Connects a Feishu bot to Skydive on macOS. Direct messages and group mentions start tasks, and Skydive can track unfinished work and reply in the original conversation.
+- [antigravity-feishu-relay](https://github.com/jiangyz-125/antigravity-feishu-relay) - Native Google Antigravity 2.0 plugin to control live desktop AI agent sessions from a 1v1 Feishu / Lark bot chat (WebSocket long connection, zero group scopes).
+
 
 ## Tools
 
