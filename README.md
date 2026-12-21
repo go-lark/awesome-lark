@@ -61,7 +61,6 @@ A curated list of awesome Feishu/Lark APIs, libraries, and resources.
 - [skydive_worker](https://github.com/octer-ai/skydive_worker): Connects a Feishu bot to Skydive on macOS. Direct messages and group mentions start tasks, and Skydive can track unfinished work and reply in the original conversation.
 - [antigravity-feishu-relay](https://github.com/jiangyz-125/antigravity-feishu-relay) - Native Google Antigravity 2.0 plugin to control live desktop AI agent sessions from a 1v1 Feishu / Lark bot chat (WebSocket long connection, zero group scopes).
 
-
 ## Tools
 
 - [Card Builder](https://open.feishu.cn/tool/cardbuilder)
