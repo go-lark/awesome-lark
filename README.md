@@ -77,4 +77,4 @@ Pull Request are welcomed.
 
 ## License
 
-Copyright (c) David Zhang, 2026. Licensed under CC0 1.0 Universal.
+Copyright (c) David Zhang, 2027. Licensed under CC0 1.0 Universal.
